@@ -13,8 +13,8 @@ Run:
 ```
 echo YOUR_DISCORD_USER_NAME `ag0 keys show YOUR_KEY_NAME --bech val --output json | jq -r .address` `date` `curl http://localhost:26657/status | jq -r .result.node_info.id` `curl http://localhost:26657/status | jq -r .result.sync_info.earliest_block_height` `curl http://localhost:26657/status | jq -r .result.sync_info.catching_up`
 ```
-[] Change `YOUR_DISCORD_USER_NAME` and `YOUR_KEY_NAME` in the above command.
-[] Paste a screenshot of the above command along with it's output in the channel, tag any of the reviewers if you want to
+- [ ] Change `YOUR_DISCORD_USER_NAME` and `YOUR_KEY_NAME` in the above command.
+- [ ] Paste a screenshot of the above command along with it's output in the channel, tag any of the reviewers if you want to
 
 ## Thanks to our reviewers
 
