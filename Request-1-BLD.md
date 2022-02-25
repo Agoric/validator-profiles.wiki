@@ -4,6 +4,7 @@ Join the [Agoric discord](https://agoric.com/discord) and make your request in t
 ## How to request ?
 
 **Setup your mainnet node, make sure it's fully synced, once done, please hop on to the discord channel as mentioned above and provide a screenshot of the below command**
+
 First install `jq` which is needed to run the command
 ```
 sudo apt-get install jq
