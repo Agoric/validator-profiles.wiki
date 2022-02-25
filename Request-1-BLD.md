@@ -9,7 +9,7 @@ First install `jq` which is needed to run the command
 ```
 sudo apt-get install jq
 ```
-Run
+Run:
 ```
 echo YOUR_DISCORD_USER_NAME `ag0 keys show wallet --bech val --output json | jq -r .address` `date` `curl http://localhost:26657/status | jq -r .result.node_info.id` `curl http://localhost:26657/status | jq -r .result.sync_info.earliest_block_height` `curl http://localhost:26657/status | jq -r .result.sync_info.catching_up`
 ```
