@@ -10,7 +10,7 @@ sudo apt-get install jq
 ```
 Run
 ```
-echo KingSuper#3702 `ag0 keys show wallet --bech val --output json | jq -r .address` `date` `curl http://localhost:26657/status | jq -r .result.node_info.id` `curl http://localhost:26657/status | jq -r .result.sync_info.earliest_block_height` `curl http://localhost:26657/status | jq -r .result.sync_info.catching_up`
+echo YOUR_DISCORD_USER_NAME `ag0 keys show wallet --bech val --output json | jq -r .address` `date` `curl http://localhost:26657/status | jq -r .result.node_info.id` `curl http://localhost:26657/status | jq -r .result.sync_info.earliest_block_height` `curl http://localhost:26657/status | jq -r .result.sync_info.catching_up`
 ```
 Paste a screenshot of the command along with it's output in the channel, tag any of the reviewers if you want to
 
