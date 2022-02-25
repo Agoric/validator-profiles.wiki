@@ -6,3 +6,5 @@ Join the [Agoric discord](https://agoric.com/discord) and make your request in t
  - 01node
  - stakely
  - pathrock
+
+_see also: [administer 1 BLD decentralization grants · Issue \#80 · Agoric/validator\-profiles](https://github.com/Agoric/validator-profiles/issues/80)_
