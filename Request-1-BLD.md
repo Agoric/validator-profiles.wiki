@@ -3,7 +3,7 @@ Join the [Agoric discord](https://agoric.com/discord) and make your request in t
 
 ## How to request ?
 
-[Setup your mainnet node](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide#mainnet-phase-0), make sure it's fully synced, once done, please hop on to the discord channel as mentioned above and provide a screenshot of the below command
+[Setup your mainnet node](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide#mainnet-phase-0), make sure it's fully synced, once done, please hop on to the [#validator-1-bld](https://discord.com/channels/585576150827532298/946137891023777802) channel and provide a screenshot of the below command
 
 First install `jq` which is needed to run the command
 ```bash
