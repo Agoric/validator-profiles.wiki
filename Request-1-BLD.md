@@ -18,10 +18,11 @@ echo YOUR_DISCORD_USER_NAME `ag0 keys show wallet --output json | jq -r .address
 
 ## Thanks to our reviewers
 
- - [aditya-manit](https://github.com/aditya-manit) / KingSuper
+ - [KingSuper](https://github.com/aditya-manit/validator-profiles/blob/7a67ad706f1227b74bf14332cdc98c49efab7d7e/KingSuper/README.md)  - [agoricvaloper1fy8r6zq3dde6n7ak6eqy5zsrp3s7sz833dmv32](https://agoric.bigdipper.live/validators/agoricvaloper1fy8r6zq3dde6n7ak6eqy5zsrp3s7sz833dmv32)
+ - [pathrocknetwork](https://github.com/Agoric/validator-profiles/blob/3e6291df7ba31720566abf2d39f0611b09f9f2ec/pathrocknetwork-README.md) - [agoricvaloper1uemhjcameshyrts58p38rkd7vmmfsry4z4xn3m](https://agoric.bigdipper.live/validators/agoricvaloper1uemhjcameshyrts58p38rkd7vmmfsry4z4xn3m
  - 01node
  - stakely
- - pathrock
+ - _...your name here?_
 
 ## Processed Requests
 ```bash
