@@ -11,7 +11,7 @@ sudo apt-get install jq
 ```
 Run:
 ```
-echo YOUR_DISCORD_USER_NAME `ag0 keys show YOUR_KEY_NAME --bech val --output json | jq -r .address` `date` `curl http://localhost:26657/status | jq -r .result.node_info.id` `curl http://localhost:26657/status | jq -r .result.sync_info.earliest_block_height` `curl http://localhost:26657/status | jq -r .result.sync_info.catching_up`
+echo YOUR_DISCORD_USER_NAME `ag0 keys show wallet --output json | jq -r .address` `ag0 keys show YOUR_KEY_NAME --bech val --output json | jq -r .address` `date` `curl http://localhost:26657/status | jq -r .result.node_info.id` `curl http://localhost:26657/status | jq -r .result.sync_info.earliest_block_height` `curl http://localhost:26657/status | jq -r .result.sync_info.catching_up`
 ```
 - [ ] Change `YOUR_DISCORD_USER_NAME` and `YOUR_KEY_NAME` in the above command.
 - [ ] Paste a screenshot of the above command along with its output in the channel, tag @mod-1-bld  if you want to
