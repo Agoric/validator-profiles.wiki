@@ -27,4 +27,4 @@ echo YOUR_DISCORD_USER_NAME `ag0 keys show wallet --output json | jq -r .address
 ```bash
 ```
 
-_see also: [administer 1 BLD decentralization grants · Issue \#80 · Agoric/validator\-profiles](https://github.com/Agoric/validator-profiles/issues/80)_
+_see also: [review Request 1 BLD requests · Issue \#80 · Agoric/validator\-profiles](https://github.com/Agoric/validator-profiles/issues/80)_
