@@ -1,5 +1,8 @@
-Join the [Agoric discord](https://agoric.com/discord) and make your request in the [#validator-1-bld](https://discord.com/channels/585576150827532298/946137891023777802) channel.
+tldr: Join the [Agoric discord](https://agoric.com/discord) and make your request in the [#validator-1-bld](https://discord.com/channels/585576150827532298/946137891023777802) channel.
 
+# Request 1 BLD
+
+The Agoric blockchain is increasingly decentralized. Anyone can start a node that follows the chain, but in order to get into the market for top 100 validators that participate in consensus, they have to have at least 1 BLD so they can execute a `create-validator` transaction. Agoric encourages node operators to Request 1 BLD for this purpose.
 
 ## How to request ?
 
