@@ -28,7 +28,11 @@ echo YOUR_DISCORD_USER_NAME `ag0 keys show YOUR_KEY_NAME --output json | jq -r .
  - _...your name here?_
 
 ## Processed Requests
-```bash
-```
+
+1. 2022-02-26 [NodeStake.top](https://agoric.bigdipper.live/transactions/57CA6F320F0CC448E122B709E4D3FC596CEECD075107AA6A23F037932FDB5306)
+1. 2022-03-07 [ItalyBLD | HWL](https://agoric.bigdipper.live/transactions/9605F848D0977AE13155271411267271CC664FE1AF481D2A0F84DC97E58E8AE0)
+1. 2022-03-10 [MonkeyDao](https://agoric.bigdipper.live/transactions/D49E3CD946D5E7987D8C52EB9827BEA71ED8350DFE2BB9110A925980A6F362F2)
+
+## References
 
 _see also: [review Request 1 BLD requests · Issue \#80 · Agoric/validator\-profiles](https://github.com/Agoric/validator-profiles/issues/80)_
