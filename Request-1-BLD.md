@@ -35,6 +35,8 @@ echo YOUR_DISCORD_USER_NAME `ag0 keys show YOUR_KEY_NAME --output json | jq -r .
 1. 2022-03-14 [GWtest](https://agoric.bigdipper.live/transactions/63C9F6850A4F7F94DAA561C3008901AE0E60CE84F6C7D0FC552A2580B54C6CC4)
 1. 2022-03-14 [agoric10mtu...](https://agoric.bigdipper.live/transactions/C36557479992D5017001D6CE914051EE121F582B878C0E0160AE742FFABD5535)
 
+_these typically come from [agoric15qxmfuf...](https://agoric.bigdipper.live/accounts/agoric15qxmfufeyj4zm9zwnsczp72elxsjsvd0vm4q8h)_
+
 ## References
 
 _see also: [review Request 1 BLD requests · Issue \#80 · Agoric/validator\-profiles](https://github.com/Agoric/validator-profiles/issues/80)_
