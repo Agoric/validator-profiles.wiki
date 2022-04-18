@@ -16,7 +16,7 @@ sudo apt-get install jq
 ```
 Run:
 ```bash
-echo "I YOUR_DISCORD_USER_NAME, understand the process takes a few days to a week" `ag0 keys show YOUR_KEY_NAME --output json | jq -r .address` `ag0 keys show YOUR_KEY_NAME --bech val --output json | jq -r .address` `date` `curl http://localhost:26657/status | jq -r .result.node_info.id` `curl http://localhost:26657/status | jq -r .result.sync_info.latest_block_height` `curl http://localhost:26657/status | jq -r .result.sync_info.catching_up`
+echo "I YOUR_DISCORD_USER_NAME, understand the process takes a few days to a week:" `ag0 keys show YOUR_KEY_NAME --output json | jq -r .address` `ag0 keys show YOUR_KEY_NAME --bech val --output json | jq -r .address` `date` `curl http://localhost:26657/status | jq -r .result.node_info.id` `curl http://localhost:26657/status | jq -r .result.sync_info.latest_block_height` `curl http://localhost:26657/status | jq -r .result.sync_info.catching_up`
 ```
 - [ ] Change `YOUR_DISCORD_USER_NAME` and `YOUR_KEY_NAME` in the above command.
 - [ ] Paste the text output, tag @mod-1-bld 
