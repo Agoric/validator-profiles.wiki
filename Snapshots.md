@@ -1,0 +1,11 @@
+These links were shared in discord. **Use at your own risk.**
+## Snapshot
+- service: https://snapshots.stake2.me/agoric/
+how to use: https://github.com/k0kk0k/cosmos-snapshots-doc/blob/main/agoric.md
+- https://github.com/c29r3/cosmos-snapshots/blob/main/Agoric.md
+- https://polkachu.com/tendermint_snapshots/agoric
+- 
+## State sync
+- https://github.com/Phantom1605/State-Sync-Snapshots#agoric
+- https://polkachu.com/state_sync/agoric
+- https://stakeangle.com/state-sync/agoric
