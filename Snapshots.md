@@ -8,3 +8,5 @@ how to use: https://github.com/k0kk0k/cosmos-snapshots-doc/blob/main/agoric.md
 - https://github.com/Phantom1605/State-Sync-Snapshots#agoric
 - https://polkachu.com/state_sync/agoric
 - https://stakeangle.com/state-sync/agoric
+
+_note: formerly [Agoric/testnet-notes/issues/42](https://github.com/Agoric/testnet-notes/issues/42)
