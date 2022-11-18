@@ -1,7 +1,8 @@
-These links were shared in discord. **Use at your own risk.**
+These links were shared in places such as discord. **Use at your own risk.**
 ## Snapshot
 - https://polkachu.com/tendermint_snapshots/agoric
 - https://services.kjnodes.com/home/mainnet/agoric/snapshot
+  - [mentioned 18 Nov 2022](https://discord.com/channels/585576150827532298/755164695849205942/1043207006267379903)
 - service: https://snapshots.stake2.me/agoric/
 how to use: https://github.com/k0kk0k/cosmos-snapshots-doc/blob/main/agoric.md
 - https://github.com/c29r3/cosmos-snapshots/blob/main/Agoric.md
